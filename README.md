@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Keshav — built in silence, now in public" width="100%">
+<img src="./banner.svg" alt="Keshav Madan — built in silence, now building in public" width="100%">
 
 <br><br>
 
@@ -10,7 +10,7 @@ That ends here. **I am going to start contributing publicly.**
 
 <br>
 
-<img src="./terminal.svg" alt="next: public commits, starting now" width="100%">
+<img src="./terminal.svg" alt="next: i start contributing publicly" width="100%">
 
 <br><br>
 
